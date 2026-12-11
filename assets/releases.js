@@ -1,5 +1,5 @@
 window.ICHIKI_CATALOG = {
-  "checkedAt": "2026-12-04T08:42:35.833Z",
+  "checkedAt": "2026-12-11T07:26:40.997Z",
   "releases": [
     {
       "id": 2063503,
